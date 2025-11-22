@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+message Employee {
+  int32 id = 1;
+  string name = 2;
+  double salary = 3;
+  string email = 4;
+  string hire_date = 5;  // format ISO "YYYY-MM-DD" ou timestamp (on utilise string pour simplicité)
+  bool active = 6;
+  repeated string skills = 7;  // ex: ["Java", "Docker"]
+}
+
+message Employees {
+  repeated Employee employee = 1;
+}

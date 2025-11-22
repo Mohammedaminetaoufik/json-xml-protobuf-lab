@@ -1,0 +1,3 @@
+<root>
+<employee><id>1</id><name>Ali</name><salary>9000</salary><email>ali@example.com</email><hire_date>2022-03-15</hire_date><active>true</active><skills>Java</skills><skills>Spring Boot</skills></employee><employee><id>2</id><name>Kamal</name><salary>22000.5</salary><email>kamal@company.org</email><hire_date>2020-11-01</hire_date><active>true</active><skills>React</skills><skills>TypeScript</skills><skills>GraphQL</skills></employee><employee><id>3</id><name>Amal</name><salary>23000.75</salary><email>amal.hr@company.org</email><hire_date>2019-08-22</hire_date><active>false</active><skills>HR</skills><skills>Recruiting</skills><skills>Communication</skills></employee>
+</root>
